@@ -32,7 +32,7 @@ The plugin is published to [Gradle Plugins portal](https://plugins.gradle.org/pl
 * `scalaVersion = <String>` (default `detected`):
   * Scala version used to denote the wartremover artifact, e.g. `scalaVersion = 2.13.16` -> `wartremover_2.13.16`; `scalaVersion = 2.13` -> `wartremover_2.13`.
   * Refer to the [Maven Repository](https://mvnrepository.com/artifact/org.wartremover/wartremover) for corresponding artifact versions.
-* `wartremoverVersion = <String>` (default `'2.4.21'` for Scala 2.11+, `2.3.7` for Scala 2.10):
+* `wartremoverVersion = <String>` (default matches plugin version):
   * Version of the `org.wartremover` dependency. This plugin is compatible with `2.x` by default, while `3.x` may require manually adding the [different Unsafe](https://github.com/wartremover/wartremover/blob/e8f4fb77aa20ea37a289dbaabf88b38be88e8e26/core/src/main/scala/org/wartremover/warts/Unsafe.scala) warts.
 
 ```
