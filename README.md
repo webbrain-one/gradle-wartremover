@@ -1,3 +1,5 @@
+
+
 # Gradle WartRemover Plugin [![Build](https://github.com/augi/gradle-wartremover/actions/workflows/build.yml/badge.svg)](https://github.com/augi/gradle-wartremover/actions/workflows/build.yml) [![Version](https://badgen.net/maven/v/maven-central/cz.augi/gradle-wartremover)](https://repo1.maven.org/maven2/cz/augi/gradle-wartremover/)
 
 Gradle plugin to apply [WartRemover](http://www.wartremover.org), the Scala linting tool.
@@ -36,7 +38,7 @@ The plugin is published to [Gradle Plugins portal](https://plugins.gradle.org/pl
   * Version of the `org.wartremover` dependency. This plugin is compatible with `2.x` by default, while `3.x` may require manually adding the [different Unsafe](https://github.com/wartremover/wartremover/blob/e8f4fb77aa20ea37a289dbaabf88b38be88e8e26/core/src/main/scala/org/wartremover/warts/Unsafe.scala) warts.
 
 ```
-watremover {
+wartremover {
     errorWarts.add('Product')
     warningWarts.add('Product')
     excludedFiles.add('src/main/scala/me/project/Main.scala')
